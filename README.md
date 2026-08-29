@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sami Uddin Shinwari — Personal Portfolio
 
 Complete merged academic, research, technical, and professional portfolio website.
@@ -34,3 +35,7 @@ Push this project to the repository:
 GitHub Pages will publish it at:
 
 `https://samshinwari.github.io/`
+=======
+# samshinwari.github.io
+Personal academic and AI research portfolio of Sami Uddin Shinwari
+>>>>>>> a98c6f7d948c8a75ffcd6799bbeb0277a2c00ca6
