@@ -3,260 +3,1196 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sami Uddin Shinwari — Data Scientist, NLP Researcher, AI Engineer, and Computer Science Educator.">
-  <meta name="keywords" content="Sami Uddin Shinwari, Data Science, NLP, Pashto NLP, Large Language Models, RAG, Agentic AI, Generative AI">
+  <meta name="description" content="Sami Uddin Shinwari — Data Scientist, NLP Researcher, AI Engineer, and Computer Science Educator. Research in Pashto NLP, LLMs, RAG, Agentic AI, and AI in Education.">
+  <meta name="keywords" content="Sami Uddin Shinwari, Data Scientist, NLP Researcher, Pashto NLP, Large Language Models, RAG, Zabta AI, Agentic AI, AI Safety, FAST-NUCES, GIKI, SkyLabs AI">
   <meta name="author" content="Sami Uddin Shinwari">
-  <title>Sami Uddin Shinwari | Data Scientist & NLP Researcher</title>
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samshinwari.github.io/">
+  <meta property="og:title" content="Sami Uddin Shinwari | Data Scientist & NLP Researcher">
+  <meta property="og:description" content="Academic & AI Engineering portfolio of Sami Uddin Shinwari. Natural Language Processing, LLMs, RAG pipelines, and CS pedagogy.">
+
+  <title>Sami Uddin Shinwari | Data Scientist, NLP Researcher & AI Engineer</title>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<header class="header">
-  <nav class="navbar container">
-    <a class="logo" href="#home"><span>&lt;/&gt;</span> SamShinwari</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu"><i></i><i></i><i></i></button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">Profile</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#publication">Publication</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#credentials">Credentials</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="assets/files/Sami_Uddin_Shinwari_CV.pdf" target="_blank">Download CV</a></li>
-    </ul>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">◐</button>
-  </nav>
-</header>
+  <!-- ==========================================================================
+       Header & Navigation
+       ========================================================================== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a class="logo" href="#home">
+        <span>&lt;/&gt;</span> SamShinwari
+      </a>
 
-<main>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i></i><i></i><i></i>
+      </button>
 
-<section class="hero" id="home">
-  <div class="grid-bg"></div>
-  <div class="container hero-content">
-    <p class="eyebrow">DATA SCIENCE · NLP · GENERATIVE AI · AI RESEARCH</p>
-    <h1>Sami Uddin<br><span>Shinwari.</span></h1>
-    <p class="hero-lead">Data Scientist, NLP Researcher, AI Engineer, and Computer Science Educator focused on Large Language Models, low-resource language technologies, Retrieval-Augmented Generation, and practical AI systems.</p>
-    <div class="hero-actions">
-      <a class="btn primary" href="#projects">Explore My Work ↗</a>
-      <a class="btn" href="#publication">View Research</a>
-      <a class="btn" href="assets/files/Sami_Uddin_Shinwari_CV.pdf" target="_blank">Download CV ↓</a>
-    </div>
-    <div class="hero-meta">
-      <div><b>Current Focus</b><span>LLMs · RAG · Agentic AI · MLOps</span></div>
-      <div><b>Research Area</b><span>Pashto NLP & Low-Resource AI</span></div>
-      <div><b>Based In</b><span>Khyber Pakhtunkhwa, Pakistan</span></div>
-    </div>
-  </div>
-</section>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Profile</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publication">Publication</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#credentials">Honors</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
-<section class="section" id="about">
-  <div class="container">
-    <div class="heading"><span>01</span><div><p class="eyebrow">PROFESSIONAL PROFILE</p><h2>Researcher. Builder. Educator.</h2></div></div>
-    <div class="two-col">
-      <p class="statement">Research-oriented <strong>Data Scientist</strong> with an MS in Data Science and more than six years of experience in Computer Science and Information Technology education.</p>
-      <div class="copy">
-        <p>My work focuses on Natural Language Processing, Machine Learning, Deep Learning, Large Language Models, Generative AI, Retrieval-Augmented Generation, Agentic AI, and low-resource language processing.</p>
-        <p>I have published peer-reviewed research on transformer-based title generation for Pashto texts using topic modeling techniques and have practical experience building AI applications with Python, embeddings, vector databases, local LLMs, and automated testing.</p>
-        <p>I completed the Advanced AI Bootcamp 2026 at GIK Institute, strengthening practical knowledge of Large Language Models, RAG, Agentic AI, Multimodal AI, and MLOps.</p>
-        <div class="facts">
-          <div><strong>6+</strong><span>Years Teaching</span></div>
-          <div><strong>1</strong><span>IEEE Publication</span></div>
-          <div><strong>MS</strong><span>Data Science</span></div>
-          <div><strong>10K+</strong><span>Pashto Articles</span></div>
+      <div class="nav-actions">
+        <a href="assets/files/Sami_Uddin_Shinwari_CV.pdf" target="_blank" rel="noopener" class="btn sm outline">CV ↓</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==========================================================================
+         Hero Section
+         ========================================================================== -->
+    <section class="hero" id="home">
+      <div class="grid-bg"></div>
+      <div class="hero-glow"></div>
+      
+      <div class="container hero-content">
+        <div class="hero-header">
+          <span class="badge pulse-badge">
+            <span class="pulse-dot"></span>
+            Open for AI Research &amp; Collaboration
+          </span>
+        </div>
+
+        <p class="eyebrow">DATA SCIENCE · NLP · GENERATIVE AI · CS PEDAGOGY</p>
+        
+        <h1>Sami Uddin<br><span class="gradient-text">Shinwari.</span></h1>
+
+        <div class="hero-roles">
+          <span>Data Scientist</span>
+          <span class="separator">—</span>
+          <span>NLP Researcher</span>
+          <span class="separator">—</span>
+          <span>AI Engineer</span>
+          <span class="separator">—</span>
+          <span>Computer Science Educator</span>
+        </div>
+
+        <p class="hero-lead">
+          Research-oriented Data Scientist with an M.S. in Data Science and over six years of experience in Computer Science education. Specialized in Natural Language Processing, low-resource language technologies (Pashto &amp; Urdu), Large Language Models, Retrieval-Augmented Generation (RAG), and trustworthy AI systems.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore Projects ↗</a>
+          <a class="btn outline" href="#publication">Peer-Reviewed Research</a>
+          <a class="btn" href="assets/files/Sami_Uddin_Shinwari_CV.pdf" target="_blank" rel="noopener">Download CV ↓</a>
+          <button class="btn outline" id="copyEmailBtn">Copy Email 📋</button>
+        </div>
+
+        <div class="hero-meta-grid">
+          <div class="meta-item">
+            <span class="meta-label">Current Focus</span>
+            <span class="meta-val">LLMs · RAG · Agentic AI · MLOps</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Research Area</span>
+            <span class="meta-val">Pashto NLP &amp; Low-Resource AI</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Bootcamp Training</span>
+            <span class="meta-val">Advanced AI Bootcamp 2026 (GIKI)</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Location</span>
+            <span class="meta-val">District Khyber, KP, Pakistan</span>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section class="section alt" id="research">
-  <div class="container">
-    <div class="heading"><span>02</span><div><p class="eyebrow">RESEARCH SUMMARY</p><h2>Research Interests</h2></div></div>
-    <p class="research-summary">My research explores NLP for low-resource languages, transformer-based language models, topic modeling, text generation, multilingual LLMs, ethical and responsible AI, fairness and safety, human value alignment, explainable AI, and trustworthy intelligent systems.</p>
-    <div class="cards">
-      <article><em>01</em><h3>Natural Language Processing</h3><p>Transformers, text generation, multilingual NLP, language modeling, and computational language technologies.</p></article>
-      <article><em>02</em><h3>Large Language Models</h3><p>LLM applications, prompting, evaluation, local models, reliability, and model behavior.</p></article>
-      <article><em>03</em><h3>Low-Resource Languages</h3><p>Pashto NLP, Urdu, multilingual datasets, and AI technologies for underrepresented languages.</p></article>
-      <article><em>04</em><h3>RAG & Agentic AI</h3><p>Document processing, embeddings, vector retrieval, grounded generation, and AI agents.</p></article>
-      <article><em>05</em><h3>Responsible AI</h3><p>Fairness, bias, safety, ethical AI, explainability, trustworthiness, and human value alignment.</p></article>
-      <article class="accent-card"><em>06</em><h3>Research to Systems</h3><p>Connecting academic research with robust, testable, and useful real-world AI systems.</p></article>
-    </div>
-  </div>
-</section>
+    <!-- ==========================================================================
+         Professional Profile / About
+         ========================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">01</span>
+          <div>
+            <p class="eyebrow">PROFESSIONAL PROFILE</p>
+            <h2>Researcher. AI Engineer. Educator.</h2>
+          </div>
+        </div>
 
-<section class="section" id="projects">
-  <div class="container">
-    <div class="heading"><span>03</span><div><p class="eyebrow">SELECTED WORK</p><h2>Projects</h2></div></div>
+        <div class="profile-grid">
+          <div class="statement-box">
+            <p class="statement">
+              Bridging the gap between cutting-edge <strong>NLP &amp; Generative AI research</strong> and robust, real-world intelligent systems, while empowering the next generation through <strong>Computer Science education</strong>.
+            </p>
+            
+            <div class="profile-narrative">
+              <p>
+                I hold a <strong>Master of Science in Data Science</strong> from FAST-NUCES Islamabad and a <strong>Bachelor of Science in Computer Science</strong> from UET Peshawar. My research focuses on advancing Natural Language Processing for underrepresented languages, specifically Pashto and Urdu, through transformer architectures and topic modeling techniques.
+              </p>
+              <p>
+                My technical engineering experience spans end-to-end AI system design, embeddings, vector databases, local LLM deployment with Ollama, RAG pipelines, invoice validation engines, and rigorous automated testing.
+              </p>
+              <p>
+                With over six years of experience teaching Computer Science and Information Technology, I bring deep pedagogy, laboratory instruction, and student mentorship into modern computing.
+              </p>
 
-    <article class="project featured">
-      <div class="project-meta"><span>2026</span><span>AI ENGINEERING · RAG · TAX DOMAIN</span></div>
-      <div class="project-main">
-        <div><h3>Zabta AI</h3><p class="subtitle">AI-Powered FBR Sales Tax Filing Helper</p></div>
-        <p>An AI system for processing, retrieving, and reasoning over Federal Board of Revenue documents, with invoice validation and tax-rule analysis workflows.</p>
+              <div class="bootcamp-highlight-inline">
+                <p>
+                  🚀 <strong>Advanced AI Bootcamp 2026 (GIK Institute &amp; SkyLabs AI):</strong> Hands-on training in LLM post-training &amp; alignment, RAG pipelines, Agentic AI, multi-agent orchestration, inference optimization, deployment, and MLOps.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <div class="pillar-icon">🗣️</div>
+              <h3>Low-Resource NLP</h3>
+              <p>Specialized in multilingual text generation, topic modeling (BERTopic/LDA), corpus construction, and transformers for underrepresented languages like Pashto.</p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">⚡</div>
+              <h3>LLMs, RAG &amp; Agents</h3>
+              <p>Building reliable, test-driven RAG pipelines using BGE-M3 embeddings, FAISS vector search, LangChain, and local Llama 3.1 models via Ollama.</p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">🛡️</div>
+              <h3>Trustworthy &amp; Safe AI</h3>
+              <p>Dedicated to LLM evaluation, bias management, fairness, accountability, interpretability, and aligning machine intelligence with human values.</p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">🎓</div>
+              <h3>Computer Science Pedagogy</h3>
+              <p>Over 6 years of classroom &amp; lab instruction, curriculum planning, project supervision, SLO-based assessment development, and digital literacy initiatives.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact-item">
+            <span class="fact-num">6+</span>
+            <span class="fact-label">Years Teaching</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-num">1</span>
+            <span class="fact-label">IEEE Publication</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-num">10K+</span>
+            <span class="fact-label">Pashto Corpus</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-num">41+</span>
+            <span class="fact-label">Pytest Suite Tests</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-num">18+</span>
+            <span class="fact-label">Certifications</span>
+          </div>
+        </div>
       </div>
-      <ul>
-        <li>FBR PDF scanning and document preprocessing</li>
-        <li>Large-scale text extraction and structured document processing</li>
-        <li>Semantic retrieval using BGE-M3 embeddings and FAISS</li>
-        <li>Local LLM integration using Ollama and Llama 3.1</li>
-        <li>Invoice parsing, normalization, validation, and sales tax calculations</li>
-        <li>Modular Python architecture and automated tests</li>
-      </ul>
-      <div class="tags"><span>Python</span><span>BGE-M3</span><span>FAISS</span><span>LangChain</span><span>Ollama</span><span>Llama 3.1</span><span>Streamlit</span><span>Pytest</span></div>
-      <a class="project-link" href="https://github.com/SamShinwari/Zabta_AI" target="_blank" rel="noopener">View Repository ↗</a>
-    </article>
+    </section>
 
-    <article class="project">
-      <div class="project-meta"><span>2022—2024</span><span>NLP · GENERATIVE AI · RESEARCH</span></div>
-      <div class="project-main">
-        <div><h3>Generative AI for Pashto Text</h3><p class="subtitle">MS Thesis Research</p></div>
-        <p>Automatic title generation for Pashto news articles using topic modeling techniques and transformer-based language models.</p>
+    <!-- ==========================================================================
+         Research Interests & Summary
+         ========================================================================== -->
+    <section class="section alt" id="research">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">02</span>
+          <div>
+            <p class="eyebrow">RESEARCH SUMMARY</p>
+            <h2>Research Agenda &amp; Focus Areas</h2>
+            <p class="heading-desc">
+              My research explores computational linguistics for low-resource languages, transformer-based language models, topic modeling, text generation, trustworthy intelligent systems, and AI-driven educational environments.
+            </p>
+          </div>
+        </div>
+
+        <div class="research-cards-grid">
+          <article class="research-card">
+            <div class="research-card-top">
+              <span class="research-card-num">01</span>
+              <span class="research-card-tag">Language AI</span>
+            </div>
+            <h3>Natural Language Processing</h3>
+            <p>Developing transformer-based architectures, neural text classification, sequence-to-sequence generation, and contextual embeddings for computational language understanding.</p>
+            <div class="research-subtopics">
+              <span>Transformers</span>
+              <span>Text Generation</span>
+              <span>Topic Modeling</span>
+              <span>Seq2Seq</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top">
+              <span class="research-card-num">02</span>
+              <span class="research-card-tag">Generative AI</span>
+            </div>
+            <h3>LLMs &amp; Generative Intelligence</h3>
+            <p>Investigating reasoning capabilities, prompt engineering, fine-tuning, retrieval augmentation, multimodal learning, and local open-weight model deployment.</p>
+            <div class="research-subtopics">
+              <span>Llama 3.1</span>
+              <span>RAG</span>
+              <span>Prompting</span>
+              <span>Multimodal AI</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top">
+              <span class="research-card-num">03</span>
+              <span class="research-card-tag">Linguistic Equity</span>
+            </div>
+            <h3>Low-Resource &amp; Multilingual NLP</h3>
+            <p>Advancing computational tools and resources for underrepresented languages such as Pashto and Urdu, from corpus curation to specialized domain generation.</p>
+            <div class="research-subtopics">
+              <span>Pashto NLP</span>
+              <span>Urdu NLP</span>
+              <span>Corpus Creation</span>
+              <span>Multilingual</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top">
+              <span class="research-card-num">04</span>
+              <span class="research-card-tag">Alignment</span>
+            </div>
+            <h3>Trustworthy AI &amp; Safety</h3>
+            <p>Analyzing failure modes, mitigating bias, ensuring accountability, evaluating hallucination rates, explainable AI, and aligning model behavior with human ethical values.</p>
+            <div class="research-subtopics">
+              <span>AI Ethics</span>
+              <span>Bias Mitigation</span>
+              <span>Explainable AI</span>
+              <span>Reliability</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top">
+              <span class="research-card-num">05</span>
+              <span class="research-card-tag">EdTech &amp; Learning</span>
+            </div>
+            <h3>AI in Education (AIED)</h3>
+            <p>Exploring multimodal learning analytics, adaptive learning environments, cognitive analytics, educational data mining, and intelligent tutoring systems.</p>
+            <div class="research-subtopics">
+              <span>Learning Analytics</span>
+              <span>Adaptive Systems</span>
+              <span>Cognitive Modeling</span>
+              <span>EdTech</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top">
+              <span class="research-card-num">06</span>
+              <span class="research-card-tag">AI Systems</span>
+            </div>
+            <h3>Agentic AI &amp; MLOps</h3>
+            <p>Building autonomous task agents, multi-agent orchestration, reproducible evaluation pipelines, tool calling, and production-grade AI architectures.</p>
+            <div class="research-subtopics">
+              <span>AI Agents</span>
+              <span>Multi-Agent</span>
+              <span>MLOps</span>
+              <span>Pytest Testing</span>
+            </div>
+          </article>
+        </div>
       </div>
-      <ul>
-        <li>Constructed and preprocessed a corpus of more than 10,000 Pashto news articles</li>
-        <li>Investigated LDA, LSA, NMF, HDP, and BERTopic</li>
-        <li>Integrated transformer-based language models for context-aware title generation</li>
-        <li>Evaluated results using ROUGE metrics and topic coherence scores</li>
-      </ul>
-      <div class="tags"><span>Python</span><span>Transformers</span><span>BERTopic</span><span>Topic Modeling</span><span>NLP</span></div>
-    </article>
+    </section>
 
-    <article class="project">
-      <div class="project-meta"><span>2019</span><span>SOFTWARE DEVELOPMENT</span></div>
-      <div class="project-main">
-        <div><h3>TABIBI</h3><p class="subtitle">Online Appointment System for Medical Services</p></div>
-        <p>A web-based medical appointment management system developed as a Bachelor's final-year project.</p>
+    <!-- ==========================================================================
+         Selected Projects
+         ========================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">03</span>
+          <div>
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2>AI &amp; Research Projects</h2>
+          </div>
+        </div>
+
+        <div class="projects-container">
+
+          <!-- Project 1: Zabta AI -->
+          <article class="project-card featured">
+            <div class="project-header-bar">
+              <div class="project-badges">
+                <span class="badge pulse-badge">Featured System</span>
+                <span class="badge">RAG &amp; LLM Engineering</span>
+              </div>
+              <span class="project-year">2026</span>
+            </div>
+
+            <div class="project-title-group">
+              <h3>Zabta AI</h3>
+              <p class="project-subtitle">AI-Powered FBR Sales Tax Filing Helper for Pakistani SMEs</p>
+            </div>
+
+            <p class="project-desc">
+              An end-to-end, privacy-centric AI application designed to ingest, process, semantically retrieve, and reason over Federal Board of Revenue (FBR) sales tax legal documents, circulars, and invoices. Engineered with a modular architecture and validated by 41 passing automated tests.
+            </p>
+
+            <div class="project-highlights-grid">
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span><strong>Document Pipeline:</strong> PDF extraction, cleaning, chunking, and metadata handling across large FBR collections.</span>
+              </div>
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span><strong>Dense Semantic Retrieval:</strong> High-precision vector search with BAAI/BGE-M3 embeddings &amp; FAISS.</span>
+              </div>
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span><strong>Local LLM Reasoning:</strong> LangChain &amp; Ollama integration with Llama 3.1 8B for offline, private reasoning.</span>
+              </div>
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span><strong>Tax Resolution Engine:</strong> Resolves conflicting tax rates, effective dates, exemptions, and invoice calculations.</span>
+              </div>
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span><strong>Automated Testing:</strong> 41 pytest test suites covering retrieval, calculations, validation, and storage.</span>
+              </div>
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span><strong>Interactive UI:</strong> Rapid prototyping and end-user workflow built with Streamlit.</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Llama 3.1 8B</span>
+                <span>Ollama</span>
+                <span>LangChain</span>
+                <span>RAG</span>
+                <span>BGE-M3</span>
+                <span>FAISS</span>
+                <span>Streamlit</span>
+                <span>Pytest</span>
+                <span>Pandas</span>
+              </div>
+              <a class="project-link-btn" href="https://github.com/SamShinwari/Zabta_AI" target="_blank" rel="noopener">
+                View on GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Pashto Title Generation -->
+          <article class="project-card">
+            <div class="project-header-bar">
+              <div class="project-badges">
+                <span class="badge">MS Thesis Research</span>
+                <span class="badge">Low-Resource NLP</span>
+              </div>
+              <span class="project-year">2022—2024</span>
+            </div>
+
+            <div class="project-title-group">
+              <h3>Generative AI for Pashto Text</h3>
+              <p class="project-subtitle">Topic Modeling &amp; Transformer-Based Title Generation</p>
+            </div>
+
+            <p class="project-desc">
+              An NLP research framework developed for automatic, context-aware title generation for Pashto news articles. Addressed the scarcity of resources in low-resource computational linguistics by combining unsupervised topic discovery with generative transformers.
+            </p>
+
+            <div class="project-highlights-grid">
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span>Constructed &amp; curated a corpus of <strong>10,000+ Pashto news articles</strong> from online sources.</span>
+              </div>
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span>Evaluated diverse topic modeling methods: LDA, LSA, NMF, HDP, and BERTopic.</span>
+              </div>
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span>Integrated transformer-based language models for high-coherence headline synthesis.</span>
+              </div>
+              <div class="highlight-item">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                <span>Validated generation accuracy using ROUGE metrics &amp; topic coherence scores.</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Transformers</span>
+                <span>BERTopic</span>
+                <span>LDA / NMF / HDP</span>
+                <span>ROUGE Metrics</span>
+                <span>Pashto NLP</span>
+                <span>Hugging Face</span>
+              </div>
+              <a class="project-link-btn" href="#publication">
+                View IEEE Publication ↓
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: TABIBI -->
+          <article class="project-card">
+            <div class="project-header-bar">
+              <div class="project-badges">
+                <span class="badge">BS Final Year Project</span>
+                <span class="badge">HealthTech</span>
+              </div>
+              <span class="project-year">2019</span>
+            </div>
+
+            <div class="project-title-group">
+              <h3>TABIBI</h3>
+              <p class="project-subtitle">Online Appointment System for Medical Services</p>
+            </div>
+
+            <p class="project-desc">
+              A healthcare management web platform developed as a Bachelor of Science final year project at UET Peshawar. Designed to streamline doctor-patient appointment booking, clinic schedule management, and medical communication services.
+            </p>
+
+            <div class="project-footer">
+              <div class="project-tags">
+                <span>Software Engineering</span>
+                <span>Database Design</span>
+                <span>Web Application</span>
+                <span>HealthTech</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
       </div>
-    </article>
-  </div>
-</section>
+    </section>
 
-<section class="section dark" id="publication">
-  <div class="container">
-    <div class="heading light"><span>04</span><div><p class="eyebrow">PEER-REVIEWED RESEARCH</p><h2>Publication</h2></div></div>
-    <article class="publication">
-      <span class="venue-label">IEEE ICET 2025</span>
-      <div>
-        <h3>Transformer-Based Title Generation for Pashto Texts Using Topic Modeling Techniques</h3>
-        <p><strong>Sami Uddin Shinwari</strong> and Omar Usman Khan</p>
-        <p>2025 20th International Conference on Emerging Technologies (ICET), IEEE</p>
-        <p>DOI: 10.1109/ICET66147.2025.11321440</p>
-        <a href="https://ieeexplore.ieee.org/document/11321440/" target="_blank" rel="noopener">View on IEEE Xplore ↗</a>
+    <!-- ==========================================================================
+         Publication Section
+         ========================================================================== -->
+    <section class="section dark-banner" id="publication">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">04</span>
+          <div>
+            <p class="eyebrow">PEER-REVIEWED RESEARCH</p>
+            <h2>Publications</h2>
+          </div>
+        </div>
+
+        <article class="pub-card">
+          <div class="pub-header">
+            <span class="venue-chip">IEEE ICET 2025 · Conference Paper</span>
+            <span class="pub-doi-badge">DOI: 10.1109/ICET66147.2025.11321440</span>
+          </div>
+
+          <h3 class="pub-title">
+            Transformer-Based Title Generation for Pashto Texts Using Topic Modeling Techniques
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Sami Uddin Shinwari</strong> and Omar Usman Khan
+          </p>
+
+          <p class="pub-venue-details">
+            Proceedings of the <em>20th IEEE International Conference on Emerging Technologies (ICET)</em>, 2025.
+          </p>
+
+          <div class="pub-abstract-box">
+            <h4>Research Abstract</h4>
+            <p>
+              This paper presents an automated NLP framework for title generation in Pashto, addressing challenges posed by low-resource linguistic environments. By assembling a 10,000+ article news corpus and integrating transformer-based language models with topic modeling algorithms (LDA, LSA, NMF, HDP, BERTopic), the proposed method produces contextually grounded and coherent article titles, validated through ROUGE and coherence metrics.
+            </p>
+          </div>
+
+          <div class="pub-actions">
+            <a class="btn btn-ieee" href="https://ieeexplore.ieee.org/document/11321440/" target="_blank" rel="noopener">
+              View on IEEE Xplore ↗
+            </a>
+            <button class="btn btn-bibtex" id="toggleBibtexBtn">Cite Publication (BibTeX) ▾</button>
+            <button class="btn btn-bibtex" id="copyBibtexBtn">Copy BibTeX 📋</button>
+          </div>
+
+          <pre class="bibtex-snippet" id="bibtexSnippet"><code>@inproceedings{shinwari2025transformer,
+  author    = {Shinwari, Sami Uddin and Khan, Omar Usman},
+  title     = {Transformer-Based Title Generation for Pashto Texts Using Topic Modeling Techniques},
+  booktitle = {Proceedings of the 20th IEEE International Conference on Emerging Technologies (ICET)},
+  year      = {2025},
+  doi       = {10.1109/ICET66147.2025.11321440},
+  publisher = {IEEE}
+}</code></pre>
+        </article>
       </div>
-    </article>
-  </div>
-</section>
+    </section>
 
-<section class="section" id="experience">
-  <div class="container">
-    <div class="heading"><span>05</span><div><p class="eyebrow">PROFESSIONAL JOURNEY</p><h2>Employment History</h2></div></div>
-    <div class="timeline">
-      <article><time>May 2025—Present</time><div><b class="label">CURRENT ROLE</b><h3>Subject Specialist (IT)</h3><p>Khyber Pakhtunkhwa Elementary and Secondary Education Department, Pakistan</p><small>Teaching advanced Information Technology and Computer Science courses; supervising practical and project-based activities; contributing to curriculum planning and educational development.</small></div></article>
-      <article><time>Oct 2021—May 2025</time><div><h3>Secondary School Teacher (IT)</h3><p>Khyber Pakhtunkhwa Elementary and Secondary Education Department, Pakistan</p><small>Taught Computer Science and Information Technology, conducted laboratory sessions and assessments, and supported students in academic and technical projects.</small></div></article>
-      <article><time>Dec 2019—Oct 2021</time><div><h3>Lecturer in Computer Science</h3><p>Shinwari Model College, Khyber, Pakistan</p><small>Delivered lectures in programming and computer science subjects, guided student projects and presentations, and organized academic seminars and technical workshops.</small></div></article>
+    <!-- ==========================================================================
+         Employment History
+         ========================================================================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">05</span>
+          <div>
+            <p class="eyebrow">PROFESSIONAL JOURNEY</p>
+            <h2>Employment History</h2>
+            <p class="heading-desc">Over 6 years of progressive experience in Computer Science and Information Technology teaching, practical lab instruction, and student development.</p>
+          </div>
+        </div>
+
+        <div class="timeline-container">
+
+          <!-- Role 1 -->
+          <article class="timeline-item">
+            <div class="timeline-date-col">
+              <span class="timeline-time">May 2025 — Present</span>
+              <span class="timeline-role-badge">Current Role</span>
+            </div>
+            <div class="timeline-content-col">
+              <h3>Subject Specialist (IT)</h3>
+              <p class="timeline-org">Khyber Pakhtunkhwa Elementary and Secondary Education Department, Pakistan</p>
+              <ul class="timeline-bullets">
+                <li>Teach advanced Computer Science and Information Technology courses at the higher secondary level.</li>
+                <li>Supervise practical computer laboratory sessions, programming exercises, and independent student projects.</li>
+                <li>Instruct students in core programming fundamentals, databases, computer applications, and AI principles.</li>
+                <li>Contribute to curriculum planning, examination design, and educational technology initiatives.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="timeline-item">
+            <div class="timeline-date-col">
+              <span class="timeline-time">Oct 2021 — May 2025</span>
+              <span class="timeline-role-badge">4 Years</span>
+            </div>
+            <div class="timeline-content-col">
+              <h3>Secondary School Teacher (IT)</h3>
+              <p class="timeline-org">Khyber Pakhtunkhwa Elementary and Secondary Education Department, Pakistan</p>
+              <ul class="timeline-bullets">
+                <li>Taught Computer Science and IT theory and conducted hands-on laboratory sessions.</li>
+                <li>Prepared teaching materials, practical exercises, and student assessments.</li>
+                <li>Guided students in technical problem-solving and developing introductory programming projects.</li>
+                <li>Supported digital literacy and technology-enhanced learning initiatives.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="timeline-item">
+            <div class="timeline-date-col">
+              <span class="timeline-time">Dec 2019 — Oct 2021</span>
+              <span class="timeline-role-badge">2 Years</span>
+            </div>
+            <div class="timeline-content-col">
+              <h3>Lecturer in Computer Science</h3>
+              <p class="timeline-org">Shinwari Model College, Landi Kotal, Khyber District, Pakistan</p>
+              <ul class="timeline-bullets">
+                <li>Delivered Intermediate Computer Science courses (Part-I &amp; Part-II).</li>
+                <li>Instructed courses in Introduction to ICT, Operating Systems, Programming Fundamentals, and SDLC.</li>
+                <li>Conducted computer laboratory sessions, guided student presentations, and supervised academic projects.</li>
+                <li>Organized academic seminars and technical workshops for college students.</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Education & Advanced Training
+         ========================================================================== -->
+    <section class="section alt" id="education">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">06</span>
+          <div>
+            <p class="eyebrow">ACADEMIC BACKGROUND</p>
+            <h2>Education &amp; Advanced Training</h2>
+          </div>
+        </div>
+
+        <div class="timeline-container">
+
+          <!-- Degree 1 -->
+          <article class="timeline-item">
+            <div class="timeline-date-col">
+              <span class="timeline-time">2022 — 2024</span>
+              <span class="timeline-role-badge">Master's Degree</span>
+            </div>
+            <div class="timeline-content-col">
+              <h3>Master of Science in Data Science</h3>
+              <p class="timeline-org">National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad, Pakistan</p>
+              <div class="education-details">
+                <p><strong>CGPA:</strong> 3.10 / 4.00</p>
+                <p><strong>Thesis:</strong> <em>“Generative-AI Based Title Generation for Pashto Texts Using Topic Modeling Techniques”</em></p>
+                <p><strong>Supervisor:</strong> <a href="https://pwr.nu.edu.pk/faculty-profile/?id=9237" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">Dr. Omar Usman Khan</a></p>
+                <p><strong>Scholarship:</strong> Fully funded under the Government of Pakistan MS Scholarship (Balochistan &amp; Former FATA Phase-II).</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Degree 2 -->
+          <article class="timeline-item">
+            <div class="timeline-date-col">
+              <span class="timeline-time">2015 — 2019</span>
+              <span class="timeline-role-badge">Bachelor's Degree</span>
+            </div>
+            <div class="timeline-content-col">
+              <h3>Bachelor of Science in Computer Science</h3>
+              <p class="timeline-org">University of Engineering and Technology (UET), Peshawar, Pakistan</p>
+              <div class="education-details">
+                <p><strong>CGPA:</strong> 3.19 / 4.00</p>
+                <p><strong>Final Year Project:</strong> <em>“TABIBI: An Online Appointment System for Medical Services”</em></p>
+                <p><strong>Supervisor:</strong> <a href="https://www.linkedin.com/in/drsyousaf/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">Dr. Suhail Yousaf</a></p>
+                <p><strong>Award:</strong> Awarded "Free Ship in Rationalized Fee" tuition concession.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Degree 3 -->
+          <article class="timeline-item">
+            <div class="timeline-date-col">
+              <span class="timeline-time">2021 — 2024</span>
+              <span class="timeline-role-badge">Professional Education</span>
+            </div>
+            <div class="timeline-content-col">
+              <h3>Bachelor of Education (B.Ed. 1.5 Year)</h3>
+              <p class="timeline-org">Allama Iqbal Open University (AIOU), Islamabad, Pakistan</p>
+              <div class="education-details">
+                <p><strong>CGPA:</strong> 2.83 / 4.00</p>
+                <p><strong>Research Project:</strong> <em>“Developing Skills among Elementary Students about the Use of Digital Learning Tools”</em></p>
+                <p><strong>Supervisor:</strong> Dr. Sher Zaman</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Training / Bootcamp -->
+          <article class="timeline-item">
+            <div class="timeline-date-col">
+              <span class="timeline-time">Jul — Aug 2026</span>
+              <span class="timeline-role-badge">Intensive Bootcamp</span>
+            </div>
+            <div class="timeline-content-col">
+              <h3>Advanced AI Bootcamp 2026</h3>
+              <p class="timeline-org">GIK Institute of Engineering Sciences and Technology in collaboration with SkyLabs AI</p>
+              <div class="education-details">
+                <p><strong>Curriculum:</strong> 8-week intensive program covering mathematical foundations for modern AI, NLP &amp; Transformers, LLMs, post-training and alignment, RAG, Agentic AI, multi-agent orchestration, inference, deployment, LLMOps/MLOps, and a capstone project.</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Technical Skills Matrix
+         ========================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">07</span>
+          <div>
+            <p class="eyebrow">TECHNICAL TOOLKIT</p>
+            <h2>Skills &amp; Competencies</h2>
+          </div>
+        </div>
+
+        <div class="skills-matrix">
+          
+          <div class="skill-category-card">
+            <div class="skill-card-header">
+              <div class="skill-cat-icon">💻</div>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-pills">
+              <span>Python</span>
+              <span>C++</span>
+              <span>Java</span>
+              <span>SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-card-header">
+              <div class="skill-cat-icon">🤖</div>
+              <h3>Generative AI, LLMs &amp; Agents</h3>
+            </div>
+            <div class="skill-pills">
+              <span>Llama 3.1 (8B)</span>
+              <span>Ollama</span>
+              <span>LangChain</span>
+              <span>RAG Pipelines</span>
+              <span>Agentic AI</span>
+              <span>Prompt Engineering</span>
+              <span>Multi-Agent Orchestration</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-card-header">
+              <div class="skill-cat-icon">📚</div>
+              <h3>Natural Language Processing</h3>
+            </div>
+            <div class="skill-pills">
+              <span>Transformers</span>
+              <span>Hugging Face</span>
+              <span>BERTopic</span>
+              <span>Topic Modeling (LDA/LSA/HDP)</span>
+              <span>Text Classification</span>
+              <span>Text Generation</span>
+              <span>Low-Resource NLP (Pashto/Urdu)</span>
+              <span>ROUGE Evaluation</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-card-header">
+              <div class="skill-cat-icon">🧠</div>
+              <h3>Machine Learning &amp; Deep Learning</h3>
+            </div>
+            <div class="skill-pills">
+              <span>PyTorch</span>
+              <span>TensorFlow</span>
+              <span>Scikit-learn</span>
+              <span>ANN &amp; CNN</span>
+              <span>RNN, LSTM &amp; GRU</span>
+              <span>Seq2Seq</span>
+              <span>Attention Mechanisms</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-card-header">
+              <div class="skill-cat-icon">📊</div>
+              <h3>Data Science, Retrieval &amp; Analytics</h3>
+            </div>
+            <div class="skill-pills">
+              <span>FAISS Vector Search</span>
+              <span>BGE-M3 Embeddings</span>
+              <span>Microsoft Power BI</span>
+              <span>Pandas &amp; NumPy</span>
+              <span>Matplotlib &amp; Seaborn</span>
+              <span>Relational Databases</span>
+              <span>Spark &amp; Hadoop Fundamentals</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card">
+            <div class="skill-card-header">
+              <div class="skill-cat-icon">⚙️</div>
+              <h3>Engineering, Testing &amp; Research Tools</h3>
+            </div>
+            <div class="skill-pills">
+              <span>Git &amp; GitHub</span>
+              <span>Pytest (Automated Testing)</span>
+              <span>Streamlit</span>
+              <span>Linux</span>
+              <span>VS Code</span>
+              <span>Jupyter &amp; Colab</span>
+              <span>LaTeX / Overleaf</span>
+              <span>Scientific Writing</span>
+            </div>
+          </div>
+
+          <div class="skill-category-card" style="grid-column: 1 / -1;">
+            <div class="skill-card-header">
+              <div class="skill-cat-icon">🌐</div>
+              <h3>Spoken &amp; Written Languages</h3>
+            </div>
+            <div class="skill-pills">
+              <span>Pashto — Native</span>
+              <span>Urdu — Native / Fluent</span>
+              <span>English — Professional Working Proficiency</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Professional Certifications
+         ========================================================================== -->
+    <section class="section alt" id="certifications">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">08</span>
+          <div>
+            <p class="eyebrow">CONTINUOUS LEARNING</p>
+            <h2>Professional Certifications</h2>
+            <p class="heading-desc">Verified credentials from leading academic institutions and AI research organizations.</p>
+          </div>
+        </div>
+
+        <div class="cert-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Certifications</button>
+          <button class="filter-btn" data-filter="ai">AI &amp; LLMs</button>
+          <button class="filter-btn" data-filter="nlp">Natural Language Processing</button>
+          <button class="filter-btn" data-filter="data">Data Science &amp; BI</button>
+          <button class="filter-btn" data-filter="math">Mathematics for ML</button>
+          <button class="filter-btn" data-filter="prog">Programming</button>
+        </div>
+
+        <div class="certs-grid" id="certsGrid">
+
+          <!-- AI & LLMs -->
+          <article class="cert-card" data-category="ai">
+            <div class="cert-top">
+              <span class="cert-org">Johns Hopkins University</span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h4>Trustworthy AI: Managing Bias, Ethics, and Accountability</h4>
+            <span class="cert-category-badge">AI Safety &amp; Ethics</span>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-top">
+              <span class="cert-org">DeepLearning.AI</span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h4>Generative AI for Everyone</h4>
+            <span class="cert-category-badge">Generative AI</span>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-top">
+              <span class="cert-org">DeepLearning.AI</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Neural Networks and Deep Learning</h4>
+            <span class="cert-category-badge">Deep Learning</span>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-top">
+              <span class="cert-org">Stanford &amp; DeepLearning.AI</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Supervised Machine Learning: Regression and Classification</h4>
+            <span class="cert-category-badge">Machine Learning</span>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-top">
+              <span class="cert-org">IBM</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Machine Learning with Python</h4>
+            <span class="cert-category-badge">Machine Learning</span>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-top">
+              <span class="cert-org">Sungkyunkwan University</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Machine Learning Basics</h4>
+            <span class="cert-category-badge">Machine Learning</span>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-top">
+              <span class="cert-org">DigiSkills.pk</span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h4>Artificial Intelligence using Python</h4>
+            <span class="cert-category-badge">Applied AI</span>
+          </article>
+
+          <!-- NLP -->
+          <article class="cert-card" data-category="nlp">
+            <div class="cert-top">
+              <span class="cert-org">DeepLearning.AI</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>NLP with Probabilistic Models</h4>
+            <span class="cert-category-badge">NLP Specialization</span>
+          </article>
+
+          <article class="cert-card" data-category="nlp">
+            <div class="cert-top">
+              <span class="cert-org">DeepLearning.AI</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>NLP with Classification and Vector Spaces</h4>
+            <span class="cert-category-badge">NLP Specialization</span>
+          </article>
+
+          <article class="cert-card" data-category="nlp">
+            <div class="cert-top">
+              <span class="cert-org">Coursera / PyCaret</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>NLP with PyCaret</h4>
+            <span class="cert-category-badge">Applied NLP</span>
+          </article>
+
+          <!-- Mathematics for ML -->
+          <article class="cert-card" data-category="math">
+            <div class="cert-top">
+              <span class="cert-org">Imperial College London</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Mathematics for Machine Learning: Linear Algebra</h4>
+            <span class="cert-category-badge">Math for ML</span>
+          </article>
+
+          <article class="cert-card" data-category="math">
+            <div class="cert-top">
+              <span class="cert-org">Imperial College London</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Mathematics for Machine Learning: Multivariate Calculus</h4>
+            <span class="cert-category-badge">Math for ML</span>
+          </article>
+
+          <article class="cert-card" data-category="math">
+            <div class="cert-top">
+              <span class="cert-org">Imperial College London</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Mathematics for Machine Learning: PCA</h4>
+            <span class="cert-category-badge">Math for ML</span>
+          </article>
+
+          <!-- Data Science & BI -->
+          <article class="cert-card" data-category="data">
+            <div class="cert-top">
+              <span class="cert-org">DigiSkills / NAVTTC</span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h4>Data Analytics and Business Intelligence</h4>
+            <span class="cert-category-badge">Power BI &amp; Analytics</span>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-top">
+              <span class="cert-org">IBM</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Applied Data Science Capstone</h4>
+            <span class="cert-category-badge">Data Science</span>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-top">
+              <span class="cert-org">IBM</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Python for Data Science, AI &amp; Development</h4>
+            <span class="cert-category-badge">Data Science</span>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-top">
+              <span class="cert-org">Microsoft / Coursera</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Prepare, Clean, Transform &amp; Load Data using Power BI</h4>
+            <span class="cert-category-badge">Business Intelligence</span>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-top">
+              <span class="cert-org">Google</span>
+              <span class="cert-year">2023</span>
+            </div>
+            <h4>Ask Questions to Make Data-Driven Decisions</h4>
+            <span class="cert-category-badge">Data Analytics</span>
+          </article>
+
+          <!-- Programming -->
+          <article class="cert-card" data-category="prog">
+            <div class="cert-top">
+              <span class="cert-org">University of Michigan</span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h4>Programming for Everybody (Getting Started with Python)</h4>
+            <span class="cert-category-badge">Programming</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Grants, Scholarships & Recognition
+         ========================================================================== -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">09</span>
+          <div>
+            <p class="eyebrow">HONORS &amp; AWARDS</p>
+            <h2>Scholarships &amp; Recognition</h2>
+          </div>
+        </div>
+
+        <div class="credentials-dual-grid">
+          
+          <div class="credential-box">
+            <h3>🎓 Grants &amp; Scholarships</h3>
+            <div class="credential-items">
+              <div class="cred-item">
+                <h4>Government of Pakistan MS Scholarship</h4>
+                <p>Awarded under the competitive federal scheme <em>“Provision of Higher Education Opportunities for Students of Balochistan and Former FATA (Phase-II)”</em>, fully funding MS in Data Science studies at FAST-NUCES Islamabad.</p>
+              </div>
+
+              <div class="cred-item">
+                <h4>BS Tuition Fee Scholarship (Free Ship)</h4>
+                <p>Awarded tuition fee concession (<em>Free Ship in Rationalized Fee</em>) during BS Computer Science studies at University of Engineering and Technology (UET) Peshawar based on academic merit.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="credential-box">
+            <h3>🏆 Recognitions &amp; Awards</h3>
+            <div class="credential-items">
+              <div class="cred-item">
+                <h4>Certificate of Appreciation — District Education Office (DEO)</h4>
+                <p>Awarded by the District Education Office Khyber for exemplary contribution to Student Learning Outcomes (SLO) based examination paper preparation and Multiple-Choice Question (MCQ) development for regional education.</p>
+              </div>
+
+              <div class="cred-item">
+                <h4>Academic Supervision &amp; Mentorship</h4>
+                <p>Recognized for supervising student programming projects, laboratory initiatives, and assisting students in university entrance preparation and technical competitions.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Public & Social Activities
+         ========================================================================== -->
+    <section class="section alt" id="activities">
+      <div class="container">
+        <div class="heading">
+          <span class="sec-num">10</span>
+          <div>
+            <p class="eyebrow">COMMUNITY &amp; IMPACT</p>
+            <h2>Public &amp; Social Engagement</h2>
+          </div>
+        </div>
+
+        <div class="activities-grid">
+          <div class="activity-card">
+            <div class="activity-icon">💡</div>
+            <h3>Student Mentorship in AI</h3>
+            <p>Mentoring high school and undergraduate students in Python programming, machine learning fundamentals, and practical AI system development.</p>
+          </div>
+
+          <div class="activity-card">
+            <div class="activity-icon">📱</div>
+            <h3>Digital Literacy Initiatives</h3>
+            <p>Participating in educational awareness campaigns to promote digital learning tools, computer literacy, and modern technology in regional institutions.</p>
+          </div>
+
+          <div class="activity-card">
+            <div class="activity-icon">🤝</div>
+            <h3>Academic Collaboration</h3>
+            <p>Supporting knowledge-sharing seminars, technical workshops, and collaborative academic learning activities across local schools and colleges.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Contact Section
+         ========================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <p class="eyebrow">11 / GET IN TOUCH</p>
+          <h2>Let's Connect &amp; <span class="gradient-text">Collaborate</span></h2>
+          <p class="contact-lead">
+            I am always open to research discussions, AI collaboration, academic inquiries, or opportunities in NLP, LLMs, and Data Science.
+          </p>
+
+          <div class="email-copy-wrapper">
+            <span class="email-address">samu.shinwari@gmail.com</span>
+            <button class="copy-btn" id="copyEmailBtn2">Copy 📋</button>
+            <a class="btn primary sm" href="mailto:samu.shinwari@gmail.com">Send Email ↗</a>
+          </div>
+
+          <div class="contact-meta-info">
+            <div class="contact-meta-item">
+              <span>📍 District Khyber, Khyber Pakhtunkhwa, Pakistan</span>
+            </div>
+            <div class="contact-meta-item">
+              <span>📞 +92 307-5734869</span>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a class="social-btn" href="https://github.com/SamShinwari" target="_blank" rel="noopener">
+              GitHub ↗
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/sami-uddin-shinwari-b53241252/" target="_blank" rel="noopener">
+              LinkedIn ↗
+            </a>
+            <a class="social-btn" href="https://pashtonlp.wordpress.com" target="_blank" rel="noopener">
+              Pashto NLP Blog ↗
+            </a>
+            <a class="social-btn" href="https://orcid.org/0009-0004-4303-7425" target="_blank" rel="noopener">
+              ORCID ↗
+            </a>
+            <a class="social-btn" href="https://samshinwari.github.io/" target="_blank" rel="noopener">
+              Portfolio ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       Footer
+       ========================================================================== -->
+  <footer>
+    <div class="container">
+      <span class="footer-credits">
+        © <span id="year"></span> Sami Uddin Shinwari · Built for Research, AI Engineering &amp; Education
+      </span>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
     </div>
-  </div>
-</section>
+  </footer>
 
-<section class="section alt" id="education">
-  <div class="container">
-    <div class="heading"><span>06</span><div><p class="eyebrow">ACADEMIC BACKGROUND</p><h2>Education & Training</h2></div></div>
-    <div class="timeline">
-      <article><time>2022—2024</time><div><b class="label">MASTER'S DEGREE</b><h3>MS in Data Science — CGPA 3.10/4.00</h3><p>National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad, Pakistan</p><small>Thesis: “Generative-AI Based Title Generation for Pashto Texts Using Topic Modeling Techniques”<br>Supervisor: Dr. Omar Usman Khan</small></div></article>
-      <article><time>2015—2019</time><div><b class="label">BACHELOR'S DEGREE</b><h3>BS in Computer Science — CGPA 3.19/4.00</h3><p>University of Engineering and Technology (UET), Peshawar, Pakistan</p><small>Final Year Project: “TABIBI: An Online Appointment System for Medical Services”<br>Supervisor: Dr. Suhail Yousaf</small></div></article>
-      <article><time>2021—2024</time><div><b class="label">PROFESSIONAL EDUCATION</b><h3>B.Ed. (1.5 Year) — CGPA 2.83/4.00</h3><p>Allama Iqbal Open University (AIOU), Islamabad, Pakistan</p><small>Research Project: “Developing Skills among Elementary Students about the Use of Digital Learning Tools”<br>Supervisor: Dr. Sher Zaman</small></div></article>
-      <article><time>Jul—Aug 2026</time><div><b class="label">RESEARCH TRAINING</b><h3>Advanced AI Bootcamp 2026</h3><p>GIK Institute of Engineering Sciences and Technology</p><small>Practical learning in Large Language Models, Retrieval-Augmented Generation, Agentic AI, Multimodal AI, and MLOps.</small></div></article>
-    </div>
-  </div>
-</section>
+  <!-- Toast Notification Box -->
+  <div id="toast" class="toast-notification"></div>
 
-<section class="section" id="credentials">
-  <div class="container">
-    <div class="heading"><span>07</span><div><p class="eyebrow">CREDENTIALS & RECOGNITION</p><h2>Certifications, Scholarships & Awards</h2></div></div>
-
-    <div class="credential-grid">
-      <article class="credential"><h3>Professional Certifications</h3>
-        <ul>
-          <li>Generative AI for Everyone — DeepLearning.AI (Jun 2026)</li>
-          <li>Natural Language Processing with Probabilistic Models — DeepLearning.AI (Oct 2023)</li>
-          <li>NLP with Classification and Vector Spaces — DeepLearning.AI (Sep 2023)</li>
-          <li>Neural Networks and Deep Learning — DeepLearning.AI (Oct 2023)</li>
-          <li>Supervised Machine Learning: Regression and Classification — Stanford University & DeepLearning.AI (Feb 2023)</li>
-          <li>Machine Learning with Python — IBM (Apr 2023)</li>
-          <li>Applied Data Science Capstone — IBM (Jul 2023)</li>
-          <li>Python for Data Science, AI & Development — IBM (Apr 2023)</li>
-          <li>Mathematics for Machine Learning: Linear Algebra — Imperial College London (Apr 2023)</li>
-          <li>Mathematics for Machine Learning: Multivariate Calculus — Imperial College London (Jun 2023)</li>
-          <li>Mathematics for Machine Learning: PCA — Imperial College London (Jul 2023)</li>
-        </ul>
-      </article>
-
-      <article class="credential"><h3>Grants & Scholarships</h3>
-        <ul>
-          <li><strong>MS Scholarship:</strong> “Provision of Higher Education Opportunities for Students of Balochistan and FATA (Phase-II)” — Government-funded scholarship during MS Data Science studies.</li>
-          <li><strong>BS Scholarship:</strong> “Free Ship in Rationalized Fee” — Tuition fee concession during BS Computer Science studies based on academic and financial criteria.</li>
-        </ul>
-        <h3 class="subheading">Recognition</h3>
-        <ul>
-          <li><strong>Certificate of Appreciation</strong>, District Education Office Khyber (DEO), for contribution to SLO-based paper and MCQ preparation.</li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section alt" id="skills">
-  <div class="container">
-    <div class="heading"><span>08</span><div><p class="eyebrow">TECHNICAL TOOLKIT</p><h2>Skills & Languages</h2></div></div>
-    <div class="skill-grid">
-      <article><h3>Programming</h3><p>Python · Java · C++</p></article>
-      <article><h3>Machine Learning</h3><p>Scikit-learn · PyTorch · TensorFlow · NumPy · Pandas · Matplotlib</p></article>
-      <article><h3>Deep Learning</h3><p>ANN · CNN · RNN · LSTM · GRU · Seq2Seq · Attention · Transformers</p></article>
-      <article><h3>Generative AI & NLP</h3><p>LLMs · Hugging Face · RAG · Prompt Engineering · Topic Modeling · Text Classification · Text Generation</p></article>
-      <article><h3>Research & Engineering</h3><p>Git · GitHub · Linux · Jupyter · Google Colab · VS Code · Overleaf · LaTeX · Research Methodology</p></article>
-      <article><h3>Languages</h3><p>Pashto — Native · Urdu — Native · English — Professional Working Proficiency</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="activities">
-  <div class="container">
-    <div class="heading"><span>09</span><div><p class="eyebrow">ACADEMIC CONTRIBUTION</p><h2>Public & Social Activities</h2></div></div>
-    <div class="activity-list">
-      <p>Mentoring students in programming and AI-related projects.</p>
-      <p>Participating in educational awareness activities related to technology and digital literacy.</p>
-      <p>Supporting academic collaboration and knowledge-sharing activities in local educational institutions.</p>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="container">
-    <p class="eyebrow">LET'S CONNECT</p>
-    <h2>Interested in research,<br><span>AI, or collaboration?</span></h2>
-    <a class="email" href="mailto:samu.shinwari@gmail.com">samu.shinwari@gmail.com ↗</a>
-    <div class="contact-details">
-      <span>District Khyber, Khyber Pakhtunkhwa, Pakistan</span>
-      <span>+92 307-5734869</span>
-    </div>
-    <div class="social">
-      <a href="https://github.com/SamShinwari" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/sami-uddin-shinwari-b53241252/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://pashtonlp.wordpress.com" target="_blank" rel="noopener">Website</a>
-      <a href="https://orcid.org/0009-0004-4303-7425" target="_blank" rel="noopener">ORCID</a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer><div class="container"><span>© <span id="year"></span> Sami Uddin Shinwari</span><span>AI · NLP · Research · Education</span></div></footer>
-<script src="assets/js/script.js"></script>
+  <!-- Client JavaScript -->
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
